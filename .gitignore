@@ -1,0 +1,49 @@
+# ROS 2 colcon workspace (root-level)
+/build/
+/install/
+/log/
+
+# Colcon/Ament (common caches; install already ignored)
+.colcon/
+
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Python packaging artifacts
+*.egg-info/
+*.dist-info/
+.eggs/
+pip-wheel-metadata/
+
+# Python virtual environments
+.venv/
+venv/
+env/
+ENV/
+.python-version
+
+# Testing caches and coverage
+.pytest_cache/
+.tox/
+.nox/
+.coverage*
+htmlcov/
+
+# Build/Dist inside packages (if used)
+dist/
+
+# Editor/IDE settings
+.vscode/
+.idea/
+*.code-workspace
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
+# Logs and temp files
+*.log
+*.bak
+*.tmp
